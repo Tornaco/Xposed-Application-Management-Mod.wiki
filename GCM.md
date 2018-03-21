@@ -6,3 +6,6 @@
 2. 添加关联启动规则 ```ALLOW GCMENHANCE com.tencent.mm```。（允许系统帮助启动（唤醒）该App，注意：此时App可能会被启动各种服务）。
 
 此时用户依然可以将微信加入 划卡强退，自启动/关联启动限制，锁屏清理，而不影响GCM消息推送接收。
+
+
+CR：https://github.com/Tornaco/X-APM/issues/55
