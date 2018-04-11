@@ -1,3 +1,19 @@
-仅支持支持GMS的设备。
+## 使用限制
+1. 仅支持支持GMS的设备。
+2. 需要借用设备自带的GCM通道。
 
-待续。
+以上均由用户维护，应用管理无法帮助你搞定，通常刷GMS，登陆google账号即可。
+
+## 解决什么问题
+1. 只要用来解决微信，虽然支持GCM，但是只用来启动微信服务来接收处理消息。
+
+## 原理
+1. 微信好友A发消息给B（B设备装了X-APM）。
+2. B设备上的GMS服务进行消息分发。
+3. X-APM在消息分发之前，取得消息内容（请参考代码[点我看源代码](https://github.com/Tornaco/X-APM/blob/master/app/src/main/java/github/tornaco/xposedmoduletest/xposed/service/opt/gcm/WeChatPushNotificationHandler.java)，X-APM不会乱用你的消息和隐私），累计消息数目，并在system_server进程发送通知（因此通知来自Android系统）。
+4. 用户点击通知，可以进入微信应用，此时累计的消息数目清零（因此消息数目仅供参考）。
+
+1--3过程无需运行微信应用。
+
+## 后续
+无需对微信进行其他保护性配置，微信只要不卸载，不冻结，可以做任何处理。
