@@ -1,4 +1,4 @@
-## 应用管理（APM）支持对GCM进行协助性的增强
+## ~~应用管理（APM）支持对GCM进行协助性的增强~~ 推荐使用[GCM代收](https://github.com/Tornaco/X-APM/wiki/GCM%E6%B6%88%E6%81%AF%E4%BB%A3%E6%94%B6)。
 
 以微信为例，实现增强GCM的用户操作方案如下：
 
