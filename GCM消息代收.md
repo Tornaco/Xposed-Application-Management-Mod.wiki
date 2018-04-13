@@ -18,3 +18,9 @@
 
 ## 后续
 无需对微信进行其他保护性配置（包括之前介绍的 关联启动规则 也不需要再针对微信GCM设定），微信只要不卸载，不冻结，可以做任何处理。
+
+## 自定义消息通知行为
+
+### 如何自定义提醒铃声
+首先准备一份铃声文件（XXX.ogg），手动将其复制到存储根目录```/Notifications/```目录下，并且重命名为```apm_custom_ringtone_${包名}.ogg```
+例如，自定义Telegram提醒铃声的文件路径：```/storage/emulated/0/Notifications/apm_custom_ringtone_org.telegram.messenger.ogg```
