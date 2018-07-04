@@ -11,7 +11,7 @@
 ## 原理
 1. 微信好友A发消息给B（B设备装了X-APM）。
 2. B设备上的GMS服务进行消息分发。
-3. X-APM在消息分发之前，取得消息内容（请参考代码[点我看源代码](https://github.com/Tornaco/X-APM/blob/master/app/src/main/java/github/tornaco/xposedmoduletest/xposed/service/opt/gcm/WeChatPushNotificationHandler.java)，X-APM不会乱用你的消息和隐私），累计消息数目，并在system_server进程发送通知（因此通知来自Android系统）。
+3. X-APM在消息分发之前，取得消息内容（请参考代码[点我看源代码](https://github.com/Tornaco/X-APM/blob/master/x-apm-framework/src/main/java/github/tornaco/xposedmoduletest/xposed/service/opt/gcm/WeChatPushNotificationHandler.java)，X-APM不会乱用你的消息和隐私），累计消息数目，并在system_server进程发送通知（因此通知来自Android系统）。
 4. 用户点击通知，可以进入微信应用，此时累计的消息数目清零（因此消息数目仅供参考）。
 
 1--3过程无需运行微信应用。
